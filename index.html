@@ -3,44 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SoFilm — Super 8 Film Camera</title>
-<meta name="description" content="SoFilm, a quiet iPhone Super 8 film camera with Live Photo export. Everything stays on your iPhone.">
+<title>sofilm — Remember how it felt.</title>
+<meta name="description" content="sofilm it. Remember how it felt. A quiet Super 8 film camera for iPhone with Live Photo export.">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header>
-  <a class="home" href="./"><img src="assets/icon.png" alt="">SoFilm</a>
-  <nav><a href="support.html">support</a><a href="privacy.html">privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">terms of use</a></nav>
-</header>
-<main>
-<section lang="en" id="en">
-  <div class="hero">
-    <img src="assets/icon.png" alt="SoFilm icon">
-    <h1>SoFilm</h1>
-    <p class="tagline">A quiet Super 8 camera for the moments between.</p>
-    <span class="store">Coming to the App Store</span>
-    <p class="lang"><a href="#zh">中文</a></p>
-  </div>
-  <h2>Super 8, live in the finder</h2>
-  <p>Open SoFilm, load a cartridge and press the red dot. Your iPhone films at 18, 24 or 30 frames a second in classic 3:4 or wide 9:16, and develops each take into a reel with grain, gate weave, halation and soft glow. Tune grain, frame, wear and glow to taste, and keep every clean original on your iPhone.</p>
-  <h2>Live Photos &amp; your roll</h2>
-  <p>Turn any moment of a reel into a Live Photo—pick up to a 3-second clip and choose your exact cover frame. Export finished reels with paper white or matte black mounting, or export the untouched original whenever you like.</p>
-  <h2>Yours, on your iPhone</h2>
-  <p>Your roll stays on your iPhone. No account, no ads, no tracking, no uploads. Original capture, five film cartridges (including DAY 100D free for launch), grain tuning, Live Photo export and all frame rates are free; every Pro cartridge and texture can be previewed live in the finder, and SoFilm Pro—once or by the year—unlocks full recording and export.</p>
-</section>
+<body class="page-home">
 
-<section lang="zh-Hans" id="zh">
-  <h1>SoFilm</h1>
-  <p class="lang">一台安静的超 8 胶片相机，留给日常里那些转瞬即逝的时刻。 · <a href="#en">English</a></p>
-  <h2>实时取景的超 8 摄影机</h2>
-  <p>打开即拍，装上一卷胶片，按下红点开始走片。SoFilm 以每秒 18、24 或 30 格拍摄经典 3:4 与宽画幅 9:16 短片，并将每一段冲洗成带有真实颗粒、片门抖动、光晕与柔光的胶片影像。每一段都会在本地完整保留干净原片。</p>
-  <h2>实况照片与胶卷相册</h2>
-  <p>任意超 8 短片均可截取最多 3 秒导出为 Apple 实况照片（Live Photo），自由挑选封面帧；支持纯白纸底与哑黑装裱，也随时可以单独导出干净原片。</p>
-  <h2>只属于你，留在 iPhone 上</h2>
-  <p>胶卷只存在你的 iPhone 本地。无需注册账户，没有广告，没有追踪，不上传任何内容。原画、5 款经典胶片（含限时免费的 DAY 100D）、颗粒调节、实况照片导出与全部帧率均免费使用；所有 Pro 胶片与质感均可实时试看，SoFilm Pro 支持一次买断或按年订阅，解锁完整录制与装裱导出。</p>
-</section>
+<main class="stage">
+  <div class="live-media" aria-hidden="true">
+    <div class="live-slide is-active" data-slide="0">
+      <video autoplay loop muted playsinline webkit-playsinline preload="auto" poster="assets/live-01.jpg">
+        <source src="assets/live-01.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="live-slide" data-slide="1">
+      <video autoplay loop muted playsinline webkit-playsinline preload="auto" poster="assets/live-02.jpg">
+        <source src="assets/live-02.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="live-slide" data-slide="2">
+      <video autoplay loop muted playsinline webkit-playsinline preload="auto" poster="assets/live-03.jpg">
+        <source src="assets/live-03.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <div class="hero-center">
+    <img class="app-icon" src="assets/icon.png" alt="sofilm">
+
+    <h1 class="slogan-lockup" aria-label="sofilm it.">
+      <img class="wordmark-svg" src="assets/sofilm-wordmark.svg" alt="sofilm">
+      <span class="slogan-it">it.</span>
+    </h1>
+
+    <p class="brand-slogan">Remember how it felt.</p>
+
+    <span class="store-pill" aria-label="Coming soon on the App Store">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+      <span class="store-pill-copy">
+        <span class="store-pill-top">Coming soon on the</span>
+        <span class="store-pill-main">App Store</span>
+      </span>
+    </span>
+
+    <div class="icon-row">
+      <a class="icon-circle" href="mailto:support@youjianyiguang.cn?subject=sofilm" title="support@youjianyiguang.cn" aria-label="Email support">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+      </a>
+      <a class="icon-circle" href="support.html" title="Support" aria-label="Support">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.4 2.4 0 0 1 4.7.7c0 1.5-2.3 1.9-2.3 3.2"/><circle cx="12" cy="16.8" r=".65" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="slide-dots" role="tablist" aria-label="Live background reels">
+    <button type="button" class="slide-dot" data-go="0" aria-current="true" aria-label="Scene 1"></button>
+    <button type="button" class="slide-dot" data-go="1" aria-current="false" aria-label="Scene 2"></button>
+    <button type="button" class="slide-dot" data-go="2" aria-current="false" aria-label="Scene 3"></button>
+  </div>
 </main>
-<footer>© 2026 Shenzhen Youjian Yiguang Culture Media Co., Ltd. · <a href="support.html">support</a> · <a href="privacy.html">privacy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">terms of use</a></footer>
+
+<footer class="slim-footer">
+  <div class="slim-footer-inner">
+    <span>© 2026 Youjian Yiguang Co., Ltd.</span>
+    <nav class="footer-nav" aria-label="Legal">
+      <a href="support.html">Support</a>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <span class="footer-sep" aria-hidden="true">|</span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.live-slide'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.slide-dot'));
+  var current = 0;
+  var timer = null;
+
+  function ensurePlay(v, restart) {
+    if (!v) return;
+    v.muted = true;
+    v.defaultMuted = true;
+    if (restart) {
+      try { v.currentTime = 0; } catch (e) {}
+    }
+    var p = v.play();
+    if (p && typeof p.catch === 'function') p.catch(function () {});
+  }
+
+  slides.forEach(function (s) {
+    var v = s.querySelector('video');
+    if (!v) return;
+    v.muted = true;
+    v.addEventListener('canplay', function () { ensurePlay(v, false); }, { once: true });
+    ensurePlay(v, false);
+  });
+
+  function show(nextIdx) {
+    if (nextIdx === current) return;
+    current = nextIdx;
+    ensurePlay(slides[current].querySelector('video'), true);
+    slides.forEach(function (s, i) { s.classList.toggle('is-active', i === current); });
+    dots.forEach(function (d, i) { d.setAttribute('aria-current', i === current ? 'true' : 'false'); });
+  }
+
+  function schedule() {
+    clearInterval(timer);
+    timer = setInterval(function () {
+      show((current + 1) % slides.length);
+    }, 5000);
+  }
+
+  schedule();
+
+  dots.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      show(parseInt(btn.getAttribute('data-go'), 10));
+      schedule();
+    });
+  });
+})();
+</script>
 </body>
 </html>
